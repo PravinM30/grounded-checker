@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported",
+    "reference": "Refunds are available within 30 days of purchase. Shipping is free on orders over $50.",
+    "answer": "You can get a refund within 30 days of purchase.",
+    "expect": ["supported"]
+  },
+  {
+    "name": "unsupported",
+    "reference": "Refunds are available within 30 days of purchase. Shipping is free on orders over $50.",
+    "answer": "Refunds are available for 90 days. We also offer free gift wrapping.",
+    "expect": ["unsupported", "unsupported"]
+  },
+  {
+    "name": "in between",
+    "reference": "Refunds are available within 30 days of purchase. Shipping is free on orders over $50.",
+    "answer": "Refunds are available within 30 days of purchase, and shipping is always free.",
+    "expect": ["supported", "partial"]
+  }
+]
