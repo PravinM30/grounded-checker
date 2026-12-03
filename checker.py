@@ -1,9 +1,4 @@
-"""Grounding checker: which claims in an AI answer does a reference document support?
 
-Usage:
-    python checker.py                              # runs the bundled examples
-    python checker.py --ref policy.txt --answer answer.txt
-"""
 import argparse
 import json
 import re
@@ -119,4 +114,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
